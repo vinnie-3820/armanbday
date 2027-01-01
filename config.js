@@ -181,7 +181,7 @@ a very Happy Birthday Jigar ka tukda ❤️
       projectorOn: "Turn on the projector"
     },
     projector: {                                          // scene 3: the photos
-      starring: "STARRING",
+      starring: "STARTING",
       portraitAlt: "{name}",
       next: "Next photo",
       back: "Back",
