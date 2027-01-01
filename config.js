@@ -52,7 +52,7 @@ window.BDAY_CONFIG = {
   // To remove a photo, delete its line.
   photos: [
     { src: "assets/images/WhatsApp Image 2027-01-01 at 10.20.25 AM.jpeg", caption: "" },
-    { src: "assets/images/photo2.jpg", caption: "" },
+    { src: "assets/images/WhatsApp Image 2027-01-01 at 10.20.26 AM.jpeg", caption: "" },
     // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 
